@@ -1,0 +1,6 @@
+Este repositorio contiene el desarrollo del caso TechStore
+en el cual se analiza la implementación de una base de datos para una tienda online. 
+Se incluye la selección del tipo de base de datos
+el análisis de riesgos de seguridad en las transacciones
+las instrucciones necesarias para su operación (DDL, DML, DCL) 
+y un diagrama de arquitectura que representa la estructura del sistema.
